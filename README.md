@@ -1,6 +1,12 @@
 # model-penyebaran-karhutla
 
+![Language](https://img.shields.io/badge/Language-Python-3776AB?style=flat-square)
+![Category](https://img.shields.io/badge/Domain-Bencana%20%26%20Kebencanaan-F97316?style=flat-square)
+![Portfolio](https://img.shields.io/badge/Portfolio-Indonesia%20Applied%20Math-0F172A?style=flat-square)
+
 Model penyebaran kebakaran hutan/lahan dengan cellular automata 8-neighbor yang dipengaruhi bahan bakar, angin, dan kemiringan lereng.
+
+![Preview model-penyebaran-karhutla](assets/preview.png)
 
 ## Struktur Proyek
 
@@ -38,3 +44,7 @@ dsb.) dengan skema kolom yang sama.
 ## Lisensi
 
 MIT
+
+---
+
+> Bagian dari portofolio **100 Proyek Matematika Terapan & Pemodelan Data Indonesia** oleh [@Anggass-piw](https://github.com/Anggass-piw).
